@@ -96,6 +96,20 @@ To learn more about React Native, take a look at the following resources:
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
 
+# Deployment Status
+
+**Latest Certificate Update:** Apr 10, 2026
+- **Status:** Active certificate in place with new upload key
+- **Package ID:** `io.github.nicholas_henwood.twa`
+- **Current Version:** 1.0.1 (versionCode: 2)
+- **Next Steps:** 
+  1. Verify release keystore fingerprints match Play Console
+  2. Increment versionCode before next upload
+  3. Generate and sign release AAB
+  4. Submit to Play Console
+
+For certificate details and full Play Store submission guidelines, see [PLAYSTORE_SUBMISSION.md](PLAYSTORE_SUBMISSION.md).
+
 # Google Play Pre-Upload Checklist
 
 Use this checklist before every release to reduce policy and review failures.

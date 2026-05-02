@@ -1,4 +1,4 @@
-package com.moodverse
+package io.github.nicholas_henwood.twa
 
 import android.app.Application
 import com.facebook.react.PackageList

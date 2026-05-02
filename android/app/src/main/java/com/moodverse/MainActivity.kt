@@ -1,4 +1,4 @@
-package com.moodverse
+package io.github.nicholas_henwood.twa
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

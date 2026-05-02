@@ -93,11 +93,27 @@ Screenshot checklist:
 - List showing at least 2 saved entries
 - Stats row visible (Entries and Great days)
 
-## 8) Pre-Submit Verification
+## 8) Certificate Fingerprints
+
+**Active Certificate (as of Apr 10, 2026):**
+- MD5: 97:49:3E:A9:6C:89:21:CB:6A:13:8C:14:43:7F:7C:CB
+- SHA1: 88:0D:BF:4B:69:44:9D:3F:C4:31:A2:59:93:CA:E3:D9:17:0E:EB:61
+
+These fingerprints are associated with the app package ID: `io.github.nicholas_henwood.twa`
+
+**Note:** The upload key was reset on Apr 10, 2026 at 9:50 AM UTC. The new certificate became valid at that time. Use the signing key configured in your local Gradle properties (MYAPP_UPLOAD_STORE_FILE) to generate compliant APK/AAB bundles.
+
+To verify your keystore fingerprints:
+```bash
+keytool -list -v -keystore path/to/release.keystore -alias your-key-alias
+```
+
+## 9) Pre-Submit Verification
 
 Before pressing Send for review:
 - versionCode increased from last upload
 - Signed release AAB (not APK debug)
+- Certificate fingerprints match Play Console (verify via above command)
 - App opens without crash on real Android device
 - No placeholder text, lorem ipsum, or unfinished features
 - Data Safety answers match shipped binaries
